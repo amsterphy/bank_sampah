@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bank Sampah Kampus</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background-color: #f8f9fa;
+        color: #212529;
+      }
+      .hero {
+        background: linear-gradient(to right, #28a745, #20c997);
+        color: white;
+        padding: 60px 0;
+      }
+      .feature-icon {
+        font-size: 2rem;
+        margin-bottom: 10px;
+      }
+      .card {
+        border: none;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+      .btn-primary {
+        background-color: #28a745;
+        border-color: #28a745;
+      }
+      .btn-primary:hover {
+        background-color: #218838;
+        border-color: #1e7e34;
+      }
+      .section {
+        padding: 60px 0;
+      }
+      .points {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #28a745;
+      }
+      .education-item {
+        margin-bottom: 20px;
+      }
+      .education-img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 8px;
+      }
+
+      @media (max-width: 690px) {
+        section#hero h1.display-4 {
+          font-size: 25px ;
+          padding: 0;
+        }
+        p.lead {
+          font-size: 12px ;
+          padding: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#hero">
+          <img
+            src="assets/unnes.png"
+            alt="Unnes"
+            width="30"
+            height="35"
+            class="d-inline-block align-text-top me-2"
+          />
+          K2_Bank Sampah Kampus
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#features">Fitur</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#dashboard">Saldo Poin</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#setor">Setor Sampah</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#tukar">Tukar Reward</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education">Edukasi</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section id="hero" class="hero text-center">
+      <div class="container">
+        <h1 class="display-4 fw-bold">✨Bank Sampah Kampus✨</h1>
+        <p class="lead mt-4">
+          Mengubah sampah kampus menjadi nilai ekonomi sekaligus <br />
+          membangun budaya hijau di kalangan mahasiswa PGSD UNNES.
+        </p>
+      </div>
+    </section>
+
+    <section id="features" class="section bg-light">
+      <div class="container">
+        <h2 class="text-center mb-5">Fitur Produk</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <div class="card-body text-center">
+                <div class="feature-icon text-success">🗑️</div>
+                <h5 class="card-title">Setor Sampah</h5>
+                <p class="card-text">
+                  Mahasiswa isi jenis &amp; berat sampah untuk mendapat poin.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <div class="card-body text-center">
+                <div class="feature-icon text-success">💰</div>
+                <h5 class="card-title">Saldo Poin</h5>
+                <p class="card-text">
+                  Poin otomatis masuk ke akun setelah setoran.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <div class="card-body text-center">
+                <div class="feature-icon text-success">📂</div>
+                <h5 class="card-title">Riwayat Transaksi</h5>
+                <p class="card-text">
+                  Catatan semua setoran yang telah dilakukan.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <div class="card-body text-center">
+                <div class="feature-icon text-success">🎁</div>
+                <h5 class="card-title">Tukar Reward</h5>
+                <p class="card-text">Mahasiswa pilih hadiah dengan poin.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <div class="card-body text-center">
+                <div class="feature-icon text-success">🌍</div>
+                <h5 class="card-title">Edukasi Lingkungan</h5>
+                <p class="card-text">
+                  Tips, artikel, dan video untuk kesadaran lingkungan.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section">
+      <div class="container">
+        <h2 class="text-center mb-4">Saldo Poin & Riwayat Transaksi</h2>
+        <div class="row">
+          <div class="col-md-6 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">Saldo Poin Anda</h5>
+                <p class="points" id="userPoints">0 Poin</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">Riwayat Transaksi</h5>
+                <ul id="transactionList" class="list-group">
+                  <li class="list-group-item">Belum ada transaksi.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="setor" class="section bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4">Setor Sampah</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <form id="setorForm">
+              <div class="mb-3">
+                <label for="wasteType" class="form-label">Jenis Sampah</label>
+                <select class="form-select" id="wasteType" required>
+                  <option value="">Pilih jenis sampah</option>
+                  <option value="plastik">Plastik</option>
+                  <option value="kertas">Kertas</option>
+                  <option value="logam">Logam</option>
+                  <option value="organik">Organik</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label for="wasteWeight" class="form-label"
+                  >Berat Sampah (kg)</label
+                >
+                <input
+                  type="number"
+                  class="form-control"
+                  id="wasteWeight"
+                  step="0.01"
+                  min="0.01"
+                  required
+                />
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Setor Sampah
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tukar" class="section">
+      <div class="container">
+        <h2 class="text-center mb-4">Tukar Reward</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card">
+              <img
+                src="https://placehold.co/300x200/green/white?text=Kuningan+Tas+Bagus"
+                alt="Ilustrasi tas kuningan dengan logo ramah lingkungan, bahan daur ulang, motif hijau dan coklat keemasan, tampilan minimalis"
+                class="card-img-top"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Tas Kantor</h5>
+                <p class="card-text">Tas kecil dari bahan daur ulang.</p>
+                <p class="text-muted">Poin: 50</p>
+                <button
+                  class="btn btn-success redeem-btn"
+                  data-points="50"
+                  data-item="Tas Kantor"
+                >
+                  Tukar
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card">
+              <img
+                src="https://placehold.co/300x200/green/white?text=Botol+Mineral+Ramah+Lingkungan"
+                alt="Ilustrasi botol minum stainless steel dengan tutup hijau, desain minimalis, motif pola daun, tampilan modern dan tahan lama"
+                class="card-img-top"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Botol Stainless</h5>
+                <p class="card-text">Botol minum yang ramah lingkungan.</p>
+                <p class="text-muted">Poin: 75</p>
+                <button
+                  class="btn btn-success redeem-btn"
+                  data-points="75"
+                  data-item="Botol Stainless"
+                >
+                  Tukar
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card">
+              <img
+                src="https://placehold.co/300x200/green/white?text=Voucher+MakanSiang"
+                alt="Ilustrasi voucher makan siang dengan motif hijau, tulisan elegan, desain sertifikat digital, logogram restoran eco-friendly"
+                class="card-img-top"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Voucher Makan Siang</h5>
+                <p class="card-text">Voucher Rp 50.000 untuk makan siang.</p>
+                <p class="text-muted">Poin: 100</p>
+                <button
+                  class="btn btn-success redeem-btn"
+                  data-points="100"
+                  data-item="Voucher Makan Siang"
+                >
+                  Tukar
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4">Edukasi Lingkungan</h2>
+        <div class="row">
+          <div class="col-md-6 mb-4 education-item">
+            <h5>Tips Mengurangi Plastik Sekali Pakai</h5>
+            <img
+              src="https://placehold.co/600x400/green/white?text=Tips+Plastik+Sekali+Pakai"
+              alt="Infografis tips mengurangi plastik sekali pakai dengan ilustrasi botol plastik, tas kresek, dan alternatif seperti tote bag, motif hijau biru biru, komposisi informatif"
+              class="education-img"
+            />
+            <p>
+              Gunakan tas belanja reusable, bawa botol minum, hindari sedotan
+              plastik. Pan pundi, sampah plastik bisa didaur ulang jadi barang
+              berguna!
+            </p>
+          </div>
+          <div class="col-md-6 mb-4 education-item">
+            <h5>Pentingnya Daur Ulang Kertas</h5>
+            <img
+              src="https://placehold.co/600x400/green/white?text=Daur+Ulang+Kertas"
+              alt="Ilustrasi proses daur ulang kertas dengan tumpukan koran lama, mesin daur ulang, hasil kertas baru, motif hijau kekuningan, tampilan proses pemahaman"
+              class="education-img"
+            />
+            <p>
+              Daur ulang kertas menghemat pohon dan energi. Setiap setelan
+              halaman kertas bisa hemat satu pohon besar!
+            </p>
+          </div>
+        </div>
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-success">Lebih Banyak Artikel</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-success text-white py-4">
+      <div class="container text-center">
+        <p>&copy; 2023 Bank Sampah Kampus. Untuk keberlanjutan lingkungan.</p>
+      </div>
+    </footer>
+
+    <script>
+      let points = parseInt(localStorage.getItem("points")) || 0;
+      let transactions = JSON.parse(localStorage.getItem("transactions")) || [];
+
+      function updateUI() {
+        document.getElementById("userPoints").innerText = points + " Poin";
+        const transactionListEl = document.getElementById("transactionList");
+        transactionListEl.innerHTML = "";
+        if (transactions.length === 0) {
+          transactionListEl.innerHTML =
+            '<li class="list-group-item">Belum ada transaksi.</li>';
+        } else {
+          transactions
+            .slice()
+            .reverse()
+            .forEach((t) => {
+              const li = document.createElement("li");
+              li.className = "list-group-item";
+              li.innerText = `${t.type} (${t.weight}kg) - ${
+                t.points
+              } poin - ${new Date(t.date).toLocaleDateString()}`;
+              transactionListEl.appendChild(li);
+            });
+        }
+        localStorage.setItem("points", points);
+        localStorage.setItem("transactions", JSON.stringify(transactions));
+      }
+
+      document
+        .getElementById("setorForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const type = document.getElementById("wasteType").value;
+          const weight = parseFloat(
+            document.getElementById("wasteWeight").value
+          );
+          if (type && weight > 0) {
+            const pointValue =
+              {
+                plastik: 10,
+                kertas: 8,
+                logam: 20,
+                organik: 5,
+              }[type] * weight;
+            points += Math.round(pointValue);
+            transactions.push({
+              type: type,
+              weight: weight,
+              points: pointValue,
+              date: new Date(),
+            });
+            updateUI();
+            this.reset();
+            alert("Setoran berhasil! Poin ditambahkan.");
+          }
+        });
+
+      document.querySelectorAll(".redeem-btn").forEach((btn) => {
+        btn.addEventListener("click", function () {
+          const item = this.dataset.item;
+          const requiredPoints = parseInt(this.dataset.points);
+          if (points >= requiredPoints) {
+            points -= requiredPoints;
+            transactions.push({
+              type: "Redeem: " + item,
+              weight: 0,
+              points: -requiredPoints,
+              date: new Date(),
+            });
+            updateUI();
+            alert("Redeem berhasil untuk " + item);
+          } else {
+            alert("Poin tidak cukup!");
+          }
+        });
+      });
+
+      updateUI();
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
